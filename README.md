@@ -1,6 +1,6 @@
-# Expected goals from open data
+# Should he have scored?
 
-I wanted to understand how expected goals models work, and the easiest way seemed to be building one and comparing it with a professional version. StatsBomb publishes free data for a number of competitions and includes its own xG value for every shot, so there is a proper benchmark to measure against.
+Every fan has shouted it at the television after a missed chance. Expected goals models answer with a number, the probability that an average player would score that chance. I wanted to understand how they work, and the easiest way seemed to be building one and comparing it with a professional version. StatsBomb publishes free data for a number of competitions and includes its own xG value for every shot, so there is a proper benchmark to measure against.
 
 The final model is a gradient boosting classifier with eight variables, trained on four European leagues from the 2015/16 season. On World Cup 2022 and Euro 2024, which I kept aside until the end, it gets 87% of the way from a constant guess to StatsBomb's own model, with a 95% interval between 77% and 95%.
 
